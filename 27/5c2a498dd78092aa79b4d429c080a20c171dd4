@@ -1,0 +1,14 @@
+VOC_Prosight.md
+  h_0aeb30c81cc925 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "275c2a498dd78092aa79b4d429c080a20c171dd4",
+  "prompts": {},
+  "humans": {
+    "h_0aeb30c81cc925": {
+      "author": "test <test@local>"
+    }
+  }
+}
